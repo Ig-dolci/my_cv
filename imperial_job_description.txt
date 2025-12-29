@@ -1,0 +1,142 @@
+IMPERIAL COLLEGE LONDON - POSITION APPLICATION
+JOB DESCRIPTION ADAPTED TO CANDIDATE PROFILE
+=============================================
+
+Position: Research Associate in Computational Mathematics & Optimization
+
+ABOUT THE CANDIDATE
+-------------------
+
+I am a computational researcher specializing in optimization algorithms and automatic differentiation frameworks, currently at Imperial College London. My expertise lies in developing efficient, scalable solutions for complex inverse problems and gradient-based optimization in scientific computing applications.
+
+CORE EXPERTISE & TECHNICAL SKILLS
+----------------------------------
+
+Algorithmic Development & Optimization:
+• Design and implementation of gradient-based optimization algorithms for large-scale inverse problems
+• Automatic differentiation frameworks for efficient sensitivity analysis
+• Adjoint methods for computing derivatives in complex physical simulations
+• Data-driven computational solvers for parameter estimation and optimal control
+• Checkpoint scheduling algorithms for memory-efficient automatic differentiation
+
+High-Performance Computing:
+• Development of scalable algorithms for parallel and distributed computing environments
+• Proficiency in HPC systems, parallel computing frameworks, and performance optimization
+• Experience with SLURM job managers and computational cluster environments
+• Optimization of computational workflows for large-scale simulations
+
+Software Engineering & Open Source:
+• Active contributor to Firedrake project (automatic differentiation and optimization framework)
+• Development experience with PETSc4py, FEniCS, and Pyadjoint libraries
+• Strong software engineering practices: version control (Git/GitHub), continuous integration, documentation
+• Published open-source software: checkpoint_schedules (Journal of Open Source Software, 2024)
+
+Programming & Technical Stack:
+• Python: NumPy, SciPy, optimization libraries, scientific computing ecosystem
+• C++: performance-critical implementations and low-level optimizations
+• Finite element methods and numerical analysis
+• Mathematical modeling of physical systems
+
+RESEARCH EXPERIENCE & IMPACT
+-----------------------------
+
+Current Role - Imperial College London:
+• Contributing to cutting-edge automatic differentiation frameworks enabling gradient-based optimization across diverse scientific applications
+• Developing algorithms that bridge theoretical mathematics with practical implementation
+• Focus on sensitivity analysis, optimal control, and inverse problem solutions
+• Collaborative work with interdisciplinary research teams
+
+Published Research:
+• Publications in top-tier journals: Journal of Fluid Mechanics, Physical Review Fluids, International Journal for Numerical Methods in Engineering
+• Demonstrated ability to conduct impactful research combining mathematical rigor with computational efficiency
+• Strong track record of translating theoretical advances into practical computational tools
+
+PhD Research - University of São Paulo:
+• Developed novel computational methods for continuum mechanics applications
+• Expertise in numerical methods, optimization algorithms, and data-driven approaches
+• Research combining mathematical analysis, algorithm design, and software implementation
+
+SPECIFIC COMPETENCIES FOR RESEARCH COMPUTING ROLES
+---------------------------------------------------
+
+Algorithm Development:
+✓ Design of novel optimization algorithms with proven convergence properties
+✓ Implementation of automatic differentiation using discrete and continuous adjoint methods
+✓ Development of memory-efficient checkpointing strategies for large-scale problems
+✓ Creation of robust, well-tested numerical methods for inverse problems
+
+Computational Frameworks:
+✓ Experience building and maintaining complex scientific software projects
+✓ Integration of multiple computational libraries and tools into cohesive frameworks
+✓ Development of user-friendly APIs for researchers and engineers
+✓ Documentation and training material creation for computational tools
+
+Scientific Computing Applications:
+✓ Inverse problems in continuum mechanics (fluid dynamics, solid mechanics)
+✓ Parameter estimation and data assimilation
+✓ Optimal control and design optimization
+✓ Full waveform inversion and seismic imaging applications
+✓ Adjoint-based sensitivity analysis for complex PDEs
+
+COLLABORATIVE & LEADERSHIP QUALITIES
+-------------------------------------
+
+• Strong believer in open science and accessible computational tools
+• Active participant in open-source communities and collaborative development
+• Experience mentoring and supporting other researchers in computational methods
+• Excellent communication skills for interdisciplinary collaboration
+• Proven ability to work effectively in team environments while driving independent research
+
+RESEARCH INTERESTS & FUTURE DIRECTIONS
+---------------------------------------
+
+My research interests align strongly with Imperial College's leadership in computational mathematics and scientific computing:
+
+• Advancing automatic differentiation methods for emerging applications in scientific machine learning
+• Developing optimization algorithms for data-driven inverse problems
+• Creating scalable computational frameworks for large-scale parameter estimation
+• Exploring connections between traditional optimization and machine learning approaches
+• Building efficient algorithms for real-time applications and uncertainty quantification
+
+TECHNICAL ENVIRONMENT READINESS
+-------------------------------
+
+Immediate productivity in:
+• Python-based scientific computing environments
+• C++ for performance-critical components
+• Linux/Unix systems and command-line tools
+• Version control systems (Git) and collaborative development platforms (GitHub)
+• HPC clusters, parallel computing frameworks, and job scheduling systems
+• Continuous integration and automated testing workflows
+
+WHY IMPERIAL COLLEGE LONDON
+----------------------------
+
+Imperial College's world-renowned research in computational mathematics, numerical analysis, and scientific computing provides the ideal environment for advancing my research agenda. The opportunity to collaborate with leading researchers while contributing to fundamental advances in optimization algorithms and automatic differentiation aligns perfectly with my expertise and career goals.
+
+I am particularly drawn to positions that allow me to:
+• Develop novel computational methods with broad scientific impact
+• Contribute to open-source software projects that serve the research community
+• Collaborate across disciplines to solve challenging computational problems
+• Mentor and support other researchers in computational mathematics
+• Bridge the gap between mathematical theory and practical implementation
+
+AVAILABILITY & COMMITMENT
+--------------------------
+
+• Immediately available for research positions at Imperial College London
+• Committed to long-term collaboration and project development
+• Flexible and adaptable to project needs and research priorities
+• Enthusiastic about taking on new challenges in computational mathematics and optimization
+
+---
+
+CONTACT INFORMATION
+-------------------
+[Your contact details]
+
+LinkedIn: [Your LinkedIn profile]
+GitHub: [Your GitHub profile]
+Google Scholar: [Your publications]
+
+This description emphasizes my direct experience with optimization algorithms, automatic differentiation, and scientific computing—all highly relevant to research computing positions at Imperial College London. I am confident that my technical expertise, research track record, and commitment to open-source development make me an excellent fit for advancing computational research initiatives.

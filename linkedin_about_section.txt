@@ -1,0 +1,66 @@
+LINKEDIN "ABOUT" SECTION
+========================
+
+Research Associate at Imperial College London | Computational Mathematics & Optimization Specialist
+
+I develop algorithms that solve complex optimization and inverse problems using automatic differentiation and data-driven computational methods. My work focuses on creating efficient, scalable solutions for large-scale scientific computing challenges.
+
+Currently at Imperial College London, I contribute to the Firedrake project, developing automatic differentiation frameworks that enable gradient-based optimization across various scientific applications. My research bridges theoretical mathematics with practical implementation, particularly in the areas of sensitivity analysis, optimal control, and parameter estimation.
+
+🔬 Research Focus:
+• Automatic differentiation & adjoint methods for gradient computation
+• Inverse problems & optimization algorithms
+• Data-driven computational solvers
+• High-performance computing & scalability
+
+💻 Technical Expertise:
+• Python (NumPy, SciPy, optimization libraries)
+• C++ for performance-critical implementations
+• Open-source software development (Firedrake, PETSc4py, FEniCS, Pyadjoint)
+• HPC environments & parallel computing
+
+🎓 Background:
+PhD in Science from University of São Paulo, with research published in leading journals including Journal of Fluid Mechanics, Physical Review Fluids, and International Journal for Numerical Methods in Engineering. My work on checkpoint_schedules was published in the Journal of Open Source Software (2024).
+
+I'm passionate about collaborative research and open-source development, believing that computational tools should be accessible and efficient. I actively contribute to several scientific computing projects and enjoy working at the intersection of mathematics, algorithms, and practical applications.
+
+Always interested in connecting with researchers and practitioners working on optimization, inverse problems, scientific machine learning, and computational mathematics.
+
+---
+
+ALTERNATIVE SHORTER VERSION (for more concise profiles):
+========================================================
+
+Research Associate at Imperial College London specializing in computational optimization and automatic differentiation algorithms.
+
+I develop data-driven computational solvers for inverse problems and optimization challenges in scientific computing. My expertise spans automatic differentiation, adjoint methods, and high-performance computing, with applications across continuum mechanics and beyond.
+
+Currently contributing to the Firedrake project, developing algorithms that enable gradient-based optimization for complex physical simulations. Strong background in Python scientific computing (NumPy, SciPy), C++, and open-source development.
+
+PhD from University of São Paulo | Published in top-tier journals (Journal of Fluid Mechanics, Physical Review Fluids) | Active contributor to Firedrake, PETSc4py, FEniCS, and Pyadjoint
+
+Open to collaborations in optimization algorithms, inverse problems, and scientific computing.
+
+---
+
+ALTERNATIVE TECHNICAL VERSION (emphasizing algorithmic work):
+=============================================================
+
+Computational researcher developing optimization algorithms and automatic differentiation frameworks at Imperial College London.
+
+My work focuses on solving inverse problems through gradient-based optimization, leveraging automatic differentiation to efficiently compute sensitivities in large-scale simulations. I design and implement algorithms that are both mathematically rigorous and computationally efficient.
+
+🔧 Core Competencies:
+• Algorithm development for gradient-based optimization
+• Automatic differentiation & adjoint methods
+• Inverse problems & parameter estimation
+• Scientific software engineering
+• High-performance computing
+
+Currently developing computational frameworks in the Firedrake project, creating tools that enable researchers and engineers to solve complex optimization problems across diverse applications.
+
+Published researcher with contributions to numerical methods, optimization algorithms, and scientific computing tools. Active in open-source communities including Firedrake, PETSc4py, and FEniCS.
+
+PhD in Computational Mathematics | Python & C++ | HPC & Parallel Computing
+
+Interested in connecting with people working on optimization, scientific computing, inverse problems, and algorithmic development.

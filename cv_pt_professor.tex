@@ -1,0 +1,194 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage[left=1.8cm, right=1.8cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{fontawesome5}
+\usepackage{tgpagella}
+\usepackage[T1]{fontenc}
+
+% Cores modernas
+\definecolor{myblue}{RGB}{0,102,204}
+\definecolor{darkgray}{RGB}{60,60,60}
+\definecolor{mediumgray}{RGB}{100,100,100}
+\definecolor{lightgray}{RGB}{180,180,180}
+
+% Configuração de hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=myblue,
+    urlcolor=myblue,
+    pdfauthor={Daiane Iglesia Dolci},
+    pdftitle={Curriculum Vitae - Daiane Iglesia Dolci}
+}
+
+% Formatação das seções
+\titleformat{\section}
+    {\Large\bfseries\color{myblue}}
+    {}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+
+\titleformat{\subsection}
+    {\large\bfseries\color{darkgray}}
+    {}{0em}{}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+
+% Remover numeração de páginas
+\pagestyle{empty}
+
+% Espaçamento entre itens
+\setlist[itemize]{leftmargin=*, itemsep=2pt, parsep=0pt, topsep=3pt}
+
+\title{Currículo}
+\author{Daiane Iglesia Dolci}
+\date{}
+
+\begin{document}
+
+% Cabeçalho personalizado
+\begin{center}
+    {\Huge\bfseries\color{darkgray} Daiane Iglesia Dolci}\\[8pt]
+    {\large\color{mediumgray} Doutora em Ciências | Pesquisadora | Docente}\\[12pt]
+    
+    \begin{tabular}{c|c|c|c}
+        \faEnvelope\ \href{mailto:daia.dolci@gmail.com}{daia.dolci@gmail.com} & 
+        \faEnvelope\ \href{mailto:d.dolci@imperial.ac.uk}{d.dolci@imperial.ac.uk} & 
+        \faLinkedin\ \href{https://linkedin.com/in/id-dolci}{id-dolci} & 
+        \faGithub\ \href{https://github.com/ig-dolci}{ig-dolci}
+    \end{tabular}
+\end{center}
+
+\vspace{8pt}
+
+\section{Resumo Profissional}
+Doutora em Ciências pela Universidade de São Paulo e atualmente Pesquisadora Associada no Imperial College London, onde venho desenvolvendo ferramentas matemáticas
+para automatização de problemas de otimização no \href{https://www.firedrakeproject.org/}{\color{myblue}projeto Firedrake}. Minha expertise combina
+matemática computacional, métodos numéricos aplicados, com foco em dinâmica de fluidos, problemas inversos e otimização. Contribuo ativamente para softwares
+científicos de código aberto (Firedrake, PETSc4py, FEniCS Project, Pyadjoint) e possuo sólida formação em programação (Python, C++, MATLAB).
+
+\textbf{Possuo licenciatura plena em Matemática e experiência didática em ensino superior e médio.}
+Destaco minha capacidade de traduzir conceitos matemáticos em aplicações práticas para engenharia, integrando teoria, computação e resolução de problemas reais.
+Tenho experiência em orientar a utilização de ferramentas computacionais modernas como recurso pedagógico, tornando o aprendizado mais interativo e aplicado.
+
+\subsection{Pesquisadora Associada, Imperial College London}
+\textit{Março 2023 -- Presente | Londres, Reino Unido}
+\begin{itemize}
+    \item Desenvolvimento de algoritmos de diferenciação automática com \href{https://www.dolfin-adjoint.org/en/latest/documentation/pyadjoint_docs.html}{\color{myblue}Pyadjoint} e \href{https://www.firedrakeproject.org/}{\color{myblue}Firedrake}.
+    \item Aplicação de métodos numéricos avançados em problemas de mecânica do contínuo e otimização.
+    \item Colaboração internacional em projetos de software científico de código aberto.
+\end{itemize}
+
+\subsection{Pesquisadora, Centro de Pesquisa para Inovação em Gases de Efeito Estufa (RCGI)}
+\textit{Março 2020 -- Fevereiro 2023 | São Paulo, Brasil}
+\begin{itemize}
+    \item Desenvolvimento de solucionadores computacionais baseados em dados para problemas inversos usando \href{https://www.devitoproject.org/}{\color{myblue}Devito} e \href{https://www.firedrakeproject.org/}{\color{myblue}Firedrake}.
+    \item Aplicação de métodos de elementos finitos e diferenças finitas em problemas de geofísica.
+    \item Otimização de desempenho computacional em clusters HPC.
+\end{itemize}
+
+\section{Experiência Didática}
+
+\subsection{Monitoria e Ensino, Universidade de São Paulo (USP)}
+\textit{2017 -- 2019 | São Paulo, Brasil}
+\begin{itemize}
+    \item \textbf{Fenômenos de Transporte}: Monitoria para cursos de engenharia, com ênfase em aplicações computacionais e resolução de problemas.
+\end{itemize}
+
+\subsection{Professora de Matemática, Colégio Saint Exupêry}
+\textit{Junho 2014 -- Fevereiro 2015 | São Paulo, Brasil}
+\begin{itemize}
+    \item Professora de matemática para ensino médio.
+    \item Desenvolvimento de material didático e preparação de aulas com foco em resolução de problemas.
+    \item Preparação de estudantes para vestibulares e exames de admissão.
+\end{itemize}
+
+\subsection{Monitoria, Universidade Estadual Paulista (UNESP)}
+\textit{2012 -- 2013 | Presidente Prudente, SP, Brasil}
+\begin{itemize}
+    \item \textbf{Cálculo Diferencial II}: Aulas de apoio e resolução de exercícios para o curso de ciências da computação.
+\end{itemize}
+
+
+
+\section{Formação Acadêmica}
+
+\subsection{Doutorado em Ciências, Universidade de São Paulo}
+\textit{2015 -- 2020 | São Paulo, Brasil}
+\begin{itemize}
+    \item Análises de sensibilidade baseadas em adjuntos para problemas de escoamento de fluidos e interação fluido-estrutura.
+    \item Programação em C++ e desenvolvimento de ferramentas numéricas avançadas.
+    \item \textbf{Tese}: Análise de estabilidade e sensibilidade de problemas de interação fluido-estrutura.
+\end{itemize}
+
+\subsection{Mestrado em Matemática Aplicada e Computacional, UNESP}
+\textit{2012 -- 2014 | Presidente Prudente, SP, Brasil}
+\begin{itemize}
+    \item Investigações numéricas de modelos algébricos de tensão extra em escoamentos viscoelásticos.
+    \item Programação em C e MATLAB para solução de equações diferenciais parciais.
+    \item \textbf{Dissertação}:  Técnica para dedução do modelo algébrico PTT, aplicações e análises numéricas em escoamentos bidimensionais.
+
+\subsection{Licenciatura em Matemática, Universidade Estadual de Mato Grosso do Sul}
+\textit{2008 -- 2011 | Nova Andradina, MS, Brasil}
+\begin{itemize}
+    \item Formação completa em matemática com habilitação para docência.
+    \item Estágios supervisionados em escolas públicas e particulares.
+\end{itemize}
+
+\section{Competências Técnicas para Ensino em Engenharias}
+
+\subsection{Domínio de Conteúdo}
+\begin{itemize}
+    \item \textbf{Matemática}: Cálculo Diferencial e Integral, Equações Diferenciais Ordinárias e Parciais, Álgebra Linear, Métodos Numéricos, Análise Numérica
+    \item \textbf{Modelagem Matemática}: Capacidade de traduzir problemas físicos reais em modelos matemáticos
+    \item \textbf{Aplicações em Engenharia}: Dinâmica de fluidos computacional, problemas de otimização, problemas inversos
+\end{itemize}
+
+\subsection{Ferramentas Computacionais}
+\begin{itemize}
+    \item \textbf{Linguagens de Programação}: Python, C++, MATLAB
+    \item \textbf{Simulação Numérica}: Métodos de elementos finitos, diferenças finitas
+    \item \textbf{Visualização}: Matplotlib, Paraview, ferramentas de plotagem científica
+    \item \textbf{Ferramentas de Ensino}: Jupyter Notebooks para aulas interativas, Git/GitHub para projetos estudantis
+\end{itemize}
+
+
+\section{Publicações Selecionadas}
+
+\subsection{Artigos em Periódicos Internacionais}
+\begin{itemize}
+    \item \href{https://onlinelibrary.wiley.com/doi/abs/10.1002/nme.7663}{\color{blue}International Journal for Numerical Methods in Engineering, 2025}. An adjoint-based methodology for sensitivity analysis of time-periodic flows with reduced time integration.
+    \item \href{https://library.seg.org/doi/abs/10.1190/geo2023-0581.1}{\color{blue}Geophysics, 2024}. Velocity model-based adapted meshes using optimal transport.
+    \item \href{https://joss.theoj.org/papers/10.21105/joss.06148}{\color{blue}Journal of Open Source Software, 2024}. checkpoint\_schedules: schedules for incremental checkpointing of adjoint simulations.
+    \item \href{https://doi.org/10.1103/PhysRevFluids.7.083901}{\color{blue}Physical Review Fluids, 2022}. Sensitivity of the least stable modes to passive control for a flow around an elastically mounted circular cylinder.
+    \item \href{https://doi.org/10.1002/nme.6601}{\color{blue}International Journal for Numerical Methods in Engineering, 2021}. Adjoint sensitivity analysis of steady laminar flows with respect to nongeometrical parameters.
+    \item \href{https://doi.org/10.1017/jfm.2019.754}{\color{blue}Journal of Fluid Mechanics, 2019}. Bifurcation analysis of the primary instability in the flow around a flexibly mounted circular cylinder.
+\end{itemize}
+
+\subsection{Pacotes Computacionais e Software de Código Aberto}
+\begin{itemize}
+    \item \href{https://www.firedrakeproject.org/}{\color{blue}Firedrake}: Plataforma para solução de equações diferenciais parciais usando elementos finitos.
+    \item \href{https://github.com/firedrakeproject/checkpoint_schedules}{\color{blue}checkpoint\_schedules}: Algoritmos para checkpointing de simulações adjuntas.
+    \item \href{https://github.com/NDF-Poli-USP/spyro}{\color{blue}Spyro}: Biblioteca Python para modelagem de ondas acústicas.
+\end{itemize}
+
+\section{Idiomas}
+\begin{itemize}
+    \item \textbf{Português}: Nativo
+    \item \textbf{Inglês}: Fluente (leitura, escrita e conversação)
+\end{itemize}
+
+\section{Qualificações e Diferenciais para Docência}
+\begin{itemize}
+    \item Licenciatura plena em Matemática com habilitação para ensino
+    \item Experiência comprovada em ensino superior e médio
+    \item Publicações científicas demonstrando domínio avançado de matemática aplicada
+    \item Capacidade de desenvolver e implementar projetos práticos com alunos
+    \item Experiência em uso de ferramentas computacionais
+    \item Vivência internacional com potencial de enriquecer a perspectiva pedagógica
+\end{itemize}
+
+\end{document}

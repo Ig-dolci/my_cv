@@ -1,0 +1,179 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[left=1.8cm, right=1.8cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{fontawesome5}
+\usepackage{tgpagella}
+\usepackage[T1]{fontenc}
+
+% Modern colors
+\definecolor{myblue}{RGB}{0,102,204}
+\definecolor{darkgray}{RGB}{60,60,60}
+\definecolor{mediumgray}{RGB}{100,100,100}
+\definecolor{lightgray}{RGB}{180,180,180}
+
+% Hyperlink configuration
+\hypersetup{
+    colorlinks=true,
+    linkcolor=myblue,
+    urlcolor=myblue,
+    pdfauthor={Daiane Iglesia Dolci},
+    pdftitle={CV - Daiane Iglesia Dolci - ML Research}
+}
+
+% Section formatting
+\titleformat{\section}
+    {\Large\bfseries\color{myblue}}
+    {}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+
+\titleformat{\subsection}
+    {\large\bfseries\color{darkgray}}
+    {}{0em}{}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+
+% No page numbers
+\pagestyle{empty}
+
+% Item spacing
+\setlist[itemize]{leftmargin=*, itemsep=2pt, parsep=0pt, topsep=3pt}
+
+\begin{document}
+
+% Custom header
+\begin{center}
+    {\Huge\bfseries\color{darkgray} Daiane Iglesia Dolci, PhD}\\[8pt]
+    {\large\color{mediumgray} Computational Researcher | Optimization \& Inverse Problems Specialist}\\[12pt]
+    
+    \begin{tabular}{c|c|c|c}
+        \faEnvelope\ \href{mailto:daia.dolci@gmail.com}{daia.dolci@gmail.com} & 
+        \faEnvelope\ \href{mailto:d.dolci@imperial.ac.uk}{d.dolci@imperial.ac.uk} & 
+        \faLinkedin\ \href{https://linkedin.com/in/id-dolci}{id-dolci} & 
+        \faGithub\ \href{https://github.com/ig-dolci}{ig-dolci}
+    \end{tabular}
+\end{center}
+
+\vspace{8pt}
+
+\section{Professional Summary}
+
+Research Associate at Imperial College London specializing in automatic differentiation algorithms and computational optimization. PhD in Science from University of São Paulo with expertise in developing data-driven computational solvers for inverse problems. Strong background in mathematical modeling, optimization algorithms, and high-performance computing. Proficient in Python with extensive experience in scientific computing libraries (NumPy, SciPy) and collaborative development of open-source research software.
+
+\section{Research Experience}
+
+\subsection{Research Associate, Imperial College London}
+\textit{March 2023 -- Present | London, United Kingdom}
+\begin{itemize}
+    \item Develop and implement automatic differentiation algorithms using \href{https://www.dolfin-adjoint.org/en/latest/documentation/pyadjoint_docs.html}{\color{myblue}Pyadjoint} for gradient-based optimization in complex physical simulations
+    \item Design computational frameworks in the \href{https://www.firedrakeproject.org/}{\color{myblue}Firedrake project} for solving large-scale optimization problems across continuum mechanics applications
+    \item Collaborate on international open-source projects with focus on algorithmic efficiency and scalability
+    \item Apply adjoint-based sensitivity analysis for parameter estimation and optimal control problems
+\end{itemize}
+
+\subsection{Researcher, Research Centre for Greenhouse Gas Innovation (RCGI)}
+\textit{March 2020 -- February 2023 | São Paulo, Brazil}
+\begin{itemize}
+    \item Developed data-driven computational solvers for inverse problems using \href{https://www.devitoproject.org/}{\color{myblue}Devito} and \href{https://www.firedrakeproject.org/}{\color{myblue}Firedrake}
+    \item Implemented optimization algorithms for full-waveform inversion with adaptive mesh refinement using optimal transport theory
+    \item Applied machine learning techniques for performance optimization on HPC clusters
+    \item Integrated wavelet transforms for improved convergence in iterative optimization processes
+\end{itemize}
+
+\section{Education}
+
+\subsection{Doctor of Science, University of São Paulo}
+\textit{2015 -- 2020 | São Paulo, Brazil}
+\begin{itemize}
+    \item \textbf{Thesis}: Bifurcation analysis and adjoint-based sensitivity analyses for fluid flow and fluid-structure interaction problems
+    \item Developed gradient-based optimization methods using automatic differentiation (C++ implementation)
+    \item Applied computational techniques for stability analysis and optimal control
+    \item Published research in top-tier journals (Journal of Fluid Mechanics, Physical Review Fluids)
+\end{itemize}
+
+\subsection{Master in Applied and Computational Mathematics}
+\textit{2012 -- 2014 | State University of São Paulo, Presidente Prudente, Brazil}
+\begin{itemize}
+    \item Numerical investigations of viscoelastic flow models with algebraic extra-stress formulations
+    \item Implementation of computational solvers in C and MATLAB
+    \item Focus on numerical analysis and optimization of partial differential equation solvers
+\end{itemize}
+
+\subsection{Bachelor in Mathematics}
+\textit{2008 -- 2011 | State University of Mato Grosso do Sul, Brazil}
+
+\section{Technical Skills}
+
+\subsection{Programming \& Software Development}
+\begin{itemize}
+    \item \textbf{Languages}: Python (advanced), C++, C, MATLAB
+    \item \textbf{Scientific Computing}: NumPy, SciPy (optimization, linear algebra), Matplotlib
+    \item \textbf{Development Tools}: Git, GitHub, Unix/Linux, Docker, CI/CD
+    \item \textbf{HPC}: SLURM job scheduling, parallel computing, distributed systems
+\end{itemize}
+
+\subsection{Core Competencies}
+\begin{itemize}
+    \item \textbf{Optimization}: Gradient-based optimization, automatic differentiation, adjoint methods, sensitivity analysis
+    \item \textbf{Inverse Problems}: Parameter estimation, data assimilation, model calibration
+    \item \textbf{Numerical Methods}: Finite element methods, finite difference methods, iterative solvers
+    \item \textbf{Mathematical Modeling}: Partial differential equations, computational physics, continuum mechanics
+    \item \textbf{Data-Driven Methods}: Algorithm development for data-driven solvers, performance optimization
+\end{itemize}
+
+\section{Open-Source Contributions}
+
+\begin{itemize}
+    \item \textbf{\href{https://www.firedrakeproject.org/}{\color{myblue}Firedrake}}: Core contributor to automated finite element framework for solving PDEs with code generation
+    \item \textbf{\href{https://github.com/firedrakeproject/checkpoint_schedules}{\color{myblue}checkpoint\_schedules}}: Lead developer - provides optimal checkpointing schedules for adjoint computations (published in Journal of Open Source Software, 2024)
+    \item \textbf{\href{https://github.com/NDF-Poli-USP/spyro}{\color{myblue}Spyro}}: Contributor - Python library for acoustic wave modeling with optimization capabilities
+    \item \textbf{PETSc4py}: Contributor to Python bindings for PETSc scientific computing toolkit
+    \item \textbf{Pyadjoint}: Developer of automatic differentiation tools for gradient-based optimization
+    \item \textbf{FEniCS Project}: Contributor to automated finite element computing platform
+\end{itemize}
+
+\section{Selected Publications}
+
+\subsection{Journal Articles}
+\begin{itemize}
+    \item \textbf{Dolci, D.I.}, Maddison, J.R., Ham, D.A., Pallez, G., Herrmann, J. (2024). \textit{checkpoint\_schedules: schedules for incremental checkpointing of adjoint simulations}. Journal of Open Source Software. \href{https://joss.theoj.org/papers/10.21105/joss.06148}{\color{myblue}[Link]}
+    
+    \item dos Santos, T.D., Olender, A., \textbf{Dolci, D.I.}, Carmo, B.S. (2024). \textit{Velocity model-based adapted meshes using optimal transport}. Geophysics. \href{https://library.seg.org/doi/abs/10.1190/geo2023-0581.1}{\color{myblue}[Link]}
+    
+    \item \textbf{Dolci, D.I.}, Silva, F.A.G., Peixoto, P.S., Volpe, E.V. (2022). \textit{Effectiveness and computational efficiency of absorbing boundary conditions for full-waveform inversion}. Geoscientific Model Development. \href{https://doi.org/10.5194/gmd-2022-48}{\color{myblue}[Link]}
+    
+    \item \textbf{Dolci, D.I.}, Carmo, B.S. (2022). \textit{Sensitivity of the least stable modes to passive control for a flow around an elastically mounted circular cylinder}. Physical Review Fluids. \href{https://doi.org/10.1103/PhysRevFluids.7.083901}{\color{myblue}[Link]}
+    
+    \item \textbf{Dolci, D.I.}, Lima, J.S.B., Privato, T.S., Carmo, B.S., Volpe, E.V. (2021). \textit{Adjoint sensitivity analysis of steady laminar flows with respect to nongeometrical parameters}. International Journal for Numerical Methods in Engineering. \href{https://doi.org/10.1002/nme.6601}{\color{myblue}[Link]}
+    
+    \item \textbf{Dolci, D.I.}, Carmo, B.S. (2019). \textit{Bifurcation analysis of the primary instability in the flow around a flexibly mounted circular cylinder}. Journal of Fluid Mechanics. \href{https://doi.org/10.1017/jfm.2019.754}{\color{myblue}[Link]}
+    
+    \item Privato, T.S., Lima, J.S.B., \textbf{Dolci, D.I.}, Carmo, B.S., Hayashi, M.T., Volpe, E.V. (2025). \textit{An adjoint-based methodology for sensitivity analysis of time-periodic flows with reduced time integration}. International Journal for Numerical Methods in Engineering. \href{https://onlinelibrary.wiley.com/doi/abs/10.1002/nme.7663}{\color{myblue}[Link]}
+\end{itemize}
+
+\subsection{Conference Proceedings}
+\begin{itemize}
+    \item Malvar, S., \textbf{Dolci, D.I.}, Carmo, B.S. (2021). \textit{FWI Performance Improvement with the Use of Wavelet Transforms}. Digital Subsurface Conference in Latin America. \href{https://doi.org/10.3997/2214-4609.202181004}{\color{myblue}[Link]}
+    
+    \item Souza, J.F.D., Silva, F.A.G., \textbf{Dolci, D.I.}, et al. (2021). \textit{An Approach for Optimizing the Performance of an FWI Application on HPC Clusters}. Digital Subsurface Conference in Latin America. \href{https://doi.org/10.3997/2214-4609.202181010}{\color{myblue}[Link]}
+\end{itemize}
+
+\section{Languages}
+\begin{itemize}
+    \item \textbf{Portuguese}: Native
+    \item \textbf{English}: Fluent (professional working proficiency)
+\end{itemize}
+
+\section{Additional Information}
+\begin{itemize}
+    \item Strong collaborative research experience with international teams
+    \item Proven track record in algorithm development and implementation
+    \item Experience with large-scale computational problems and HPC environments
+    \item Active contributor to open-source scientific software communities
+    \item Published researcher with peer-reviewed articles in high-impact journals
+\end{itemize}
+
+\end{document}

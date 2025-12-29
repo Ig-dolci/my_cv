@@ -1,0 +1,53 @@
+LINKEDIN JOB DESCRIPTION - RESEARCH ASSOCIATE, IMPERIAL COLLEGE LONDON
+========================================================================
+
+Research Associate developing automatic differentiation algorithms and computational optimization frameworks for large-scale scientific computing.
+
+I develop and implement automatic differentiation algorithms using Pyadjoint for gradient-based optimization in complex physical simulations. My work involves designing computational frameworks in the Firedrake project for solving large-scale optimization problems across continuum mechanics applications.
+
+Key responsibilities include:
+• Implementing adjoint-based sensitivity analysis for parameter estimation and optimal control
+• Collaborating on international open-source projects with focus on algorithmic efficiency and scalability
+• Contributing to core development of scientific computing tools (Firedrake, PETSc4py, Pyadjoint)
+• Developing algorithms that enable researchers to solve inverse problems and optimization challenges
+
+Working at the intersection of mathematics, algorithms, and practical computational applications to create tools that advance scientific research.
+
+---
+
+ALTERNATIVE SHORTER VERSION:
+=============================
+
+Research Associate at Imperial College London developing automatic differentiation algorithms and optimization frameworks for scientific computing.
+
+I implement gradient-based optimization methods using Pyadjoint and design computational frameworks in the Firedrake project for large-scale inverse problems. My work focuses on adjoint-based sensitivity analysis, parameter estimation, and collaborative development of open-source scientific software.
+
+Specializing in algorithmic efficiency, scalability, and creating computational tools that enable breakthrough research across continuum mechanics applications.
+
+---
+
+LINKEDIN JOB DESCRIPTION - RESEARCHER, RCGI (2020-2023)
+========================================================
+
+Researcher developing data-driven computational solvers for inverse problems in geophysical applications, with focus on full-waveform inversion and optimization algorithms.
+
+I developed computational solvers for inverse problems using Devito and Firedrake, implementing optimization algorithms for full-waveform inversion with adaptive mesh refinement using optimal transport theory. My work combined mathematical modeling with machine learning techniques for performance optimization on HPC clusters.
+
+Key achievements include:
+• Implemented optimization algorithms for seismic imaging with adaptive mesh refinement
+• Applied machine learning techniques for HPC performance optimization
+• Integrated wavelet transforms to improve convergence in iterative optimization
+• Developed scalable algorithms for large-scale geophysical inverse problems
+
+Specialized in bridging computational mathematics, optimization algorithms, and geophysical applications.
+
+---
+
+ALTERNATIVE SHORTER VERSION (RCGI):
+====================================
+
+Researcher at RCGI developing data-driven computational solvers for inverse problems using Devito and Firedrake.
+
+I implemented optimization algorithms for full-waveform inversion with adaptive mesh refinement using optimal transport theory. Applied machine learning techniques for HPC performance optimization and integrated wavelet transforms for improved convergence in iterative processes.
+
+Focus on computational efficiency, algorithm development, and solving large-scale geophysical inverse problems.

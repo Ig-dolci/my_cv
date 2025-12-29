@@ -1,0 +1,178 @@
+IMPERIAL COLLEGE LONDON - RESEARCH ASSOCIATE POSITION
+Job Description Based on Current Role and Experience
+====================================================
+
+POSITION OVERVIEW
+-----------------
+
+Research Associate specializing in automatic differentiation algorithms and computational optimization for large-scale scientific computing applications. This role involves developing cutting-edge algorithmic frameworks, implementing gradient-based optimization methods, and contributing to open-source scientific software projects.
+
+
+CORE RESPONSIBILITIES
+---------------------
+
+Algorithm Development & Implementation:
+• Develop and implement automatic differentiation algorithms using Pyadjoint for gradient-based optimization in complex physical simulations
+• Design and maintain computational frameworks within the Firedrake project for solving large-scale optimization problems across continuum mechanics applications
+• Create efficient algorithms for adjoint-based sensitivity analysis in parameter estimation and optimal control problems
+• Implement advanced numerical methods for inverse problems and data assimilation
+
+Computational Framework Design:
+• Architect scalable computational frameworks for solving partial differential equations with optimization capabilities
+• Develop code generation tools for automated finite element methods
+• Design APIs and interfaces for research software that balance usability with computational efficiency
+• Integrate multiple computational libraries into cohesive, well-documented frameworks
+
+Collaborative Research & Open-Source Development:
+• Collaborate on international open-source projects with focus on algorithmic efficiency and scalability
+• Contribute to core development of Firedrake, PETSc4py, Pyadjoint, and related scientific computing tools
+• Lead development of specialized tools such as checkpoint_schedules for optimal checkpointing in adjoint computations
+• Work with interdisciplinary research teams across computational mathematics, physics, and engineering
+
+
+TECHNICAL EXPERTISE REQUIRED
+-----------------------------
+
+Mathematical & Algorithmic Skills:
+• Deep understanding of gradient-based optimization methods and automatic differentiation techniques
+• Expertise in adjoint methods for computing sensitivities in complex simulations
+• Strong background in numerical analysis, particularly finite element methods and iterative solvers
+• Knowledge of inverse problems, parameter estimation, and optimal control theory
+• Experience with stability analysis and sensitivity computations for dynamical systems
+
+Programming & Software Development:
+• Advanced proficiency in Python with extensive use of NumPy, SciPy (optimization, linear algebra), and scientific computing ecosystem
+• Strong C++ skills for performance-critical implementations
+• Experience with version control (Git/GitHub), continuous integration, and collaborative software development
+• Proficiency in Unix/Linux environments, shell scripting, and development tools
+• Familiarity with containerization (Docker) and reproducible research practices
+
+High-Performance Computing:
+• Experience with SLURM job scheduling and cluster computing environments
+• Knowledge of parallel computing frameworks and distributed systems
+• Ability to optimize algorithms for computational efficiency and scalability
+• Understanding of memory management and performance profiling for large-scale simulations
+
+Scientific Software Development:
+• Proven track record of contributing to open-source scientific computing projects
+• Experience with finite element software packages (Firedrake, FEniCS, or similar)
+• Familiarity with PETSc and other large-scale solver libraries
+• Ability to write clean, well-documented, and maintainable code
+• Experience creating user-facing documentation and tutorials
+
+
+RESEARCH AREAS & APPLICATIONS
+------------------------------
+
+Core Research Focus:
+• Automatic differentiation frameworks for scientific computing
+• Optimization algorithms for large-scale inverse problems
+• Adjoint-based sensitivity analysis and gradient computation
+• Checkpointing strategies for memory-efficient automatic differentiation
+• Data-driven computational solvers
+
+Application Domains:
+• Continuum mechanics (fluid dynamics, solid mechanics, fluid-structure interaction)
+• Full-waveform inversion and seismic imaging
+• Parameter estimation and model calibration
+• Optimal control and design optimization
+• Computational physics and mathematical modeling
+
+
+QUALIFICATIONS & EXPERIENCE
+----------------------------
+
+Essential:
+• PhD in Applied Mathematics, Computational Science, Computer Science, or related field
+• Strong publication record in computational mathematics or scientific computing
+• Demonstrated expertise in optimization algorithms and automatic differentiation
+• Proficiency in Python and experience with scientific computing libraries
+• Track record of collaborative research and open-source software contributions
+• Excellent communication skills for interdisciplinary collaboration
+
+Desirable:
+• Experience with finite element methods and PDE solvers
+• Knowledge of C++ for high-performance computing applications
+• Familiarity with machine learning techniques for computational science
+• Experience with geophysical applications (seismic inversion, wave modeling)
+• Background in fluid mechanics or continuum mechanics
+• Previous contributions to Firedrake, FEniCS, PETSc, or similar projects
+
+
+PROJECT CONTRIBUTIONS & DELIVERABLES
+-------------------------------------
+
+Software Development:
+• Maintain and extend automatic differentiation capabilities in Firedrake ecosystem
+• Develop specialized algorithms for optimal checkpointing and memory management
+• Create computational tools for gradient-based optimization in diverse applications
+• Implement performance optimizations for large-scale simulations
+• Write comprehensive documentation and user guides
+
+Research Outputs:
+• Publish research findings in high-impact peer-reviewed journals
+• Present work at international conferences and workshops
+• Contribute to grant proposals and research reports
+• Mentor junior researchers and PhD students
+• Engage with user community through tutorials and support
+
+Community Engagement:
+• Participate in open-source development communities
+• Provide technical support for software users
+• Organize workshops or training sessions on computational methods
+• Collaborate with academic and industrial partners
+
+
+WORKING ENVIRONMENT
+-------------------
+
+• Dynamic, collaborative research environment at Imperial College London
+• Work with world-leading researchers in computational mathematics and scientific computing
+• Access to high-performance computing facilities and advanced research infrastructure
+• Opportunities for international collaboration and conference participation
+• Flexible working arrangements with focus on research productivity
+• Strong emphasis on open science and reproducible research
+
+
+CAREER DEVELOPMENT OPPORTUNITIES
+---------------------------------
+
+• Lead development of novel algorithmic methods with broad scientific impact
+• Build expertise in cutting-edge automatic differentiation and optimization techniques
+• Establish collaborations with leading researchers worldwide
+• Develop skills in research leadership and project management
+• Gain experience in grant writing and research proposal development
+• Mentor and supervise graduate students and junior researchers
+
+
+KEY PERFORMANCE INDICATORS
+---------------------------
+
+• Quality and impact of algorithm implementations
+• Contributions to open-source software projects (commits, features, documentation)
+• Publications in peer-reviewed journals and conference proceedings
+• User adoption and community engagement with developed tools
+• Collaboration effectiveness with interdisciplinary research teams
+• Meeting project milestones and deliverables on schedule
+
+
+ABOUT IMPERIAL COLLEGE LONDON
+------------------------------
+
+Imperial College London is consistently ranked among the world's top universities for science, engineering, and mathematics. The Department of Mathematics and associated research groups provide an exceptional environment for computational research, with strong connections to applications in engineering, physics, and data science.
+
+The research group focuses on advancing the state-of-the-art in scientific computing through the development of innovative algorithms and software tools. We are committed to open science, collaborative research, and making computational methods accessible to the broader scientific community.
+
+
+APPLICATION REQUIREMENTS
+-------------------------
+
+Candidates should provide:
+• Current CV with publication list
+• Research statement outlining relevant experience and future research interests
+• Names and contact information for three academic references
+• Examples of software contributions (GitHub profile, code repositories)
+• Statement addressing how your experience aligns with the role requirements
+
+
+This position offers an exciting opportunity to work at the forefront of computational mathematics, developing algorithms and software that enable breakthrough research across multiple scientific disciplines. The role combines theoretical depth with practical impact, contributing to tools used by researchers worldwide.
